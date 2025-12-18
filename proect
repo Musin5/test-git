@@ -1,0 +1,73 @@
+
+Said_Temirhanov-@Said_Temirhanov MINGW64 ~ (master)
+$ mkdir task-manager
+
+Said_Temirhanov-@Said_Temirhanov MINGW64 ~ (master)
+$ cd task-manager
+
+Said_Temirhanov-@Said_Temirhanov MINGW64 ~/task-manager (master)
+$ git init
+Initialized empty Git repository in C:/Users/Said_Temirhanov-/task-manager/.git/
+
+Said_Temirhanov-@Said_Temirhanov MINGW64 ~/task-manager (master)
+$ echo "node_modules/" > .gitignore
+
+Said_Temirhanov-@Said_Temirhanov MINGW64 ~/task-manager (master)
+$ echo ".env" >> .gitignore
+
+Said_Temirhanov-@Said_Temirhanov MINGW64 ~/task-manager (master)
+$ mkdir src tests docs
+
+Said_Temirhanov-@Said_Temirhanov MINGW64 ~/task-manager (master)
+$ touch src/main.js README.md
+
+Said_Temirhanov-@Said_Temirhanov MINGW64 ~/task-manager (master)
+$ git add .
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+
+Said_Temirhanov-@Said_Temirhanov MINGW64 ~/task-manager (master)
+$ git commit -m "Initial project structure"
+[master (root-commit) 31becce] Initial project structure
+ 3 files changed, 2 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 README.md
+ create mode 100644 src/main.js
+
+Said_Temirhanov-@Said_Temirhanov MINGW64 ~/task-manager (master)
+$ git checkout -b develop
+Switched to a new branch 'develop'
+
+Said_Temirhanov-@Said_Temirhanov MINGW64 ~/task-manager (develop)
+$ git checkout -b feature/task-crud
+Switched to a new branch 'feature/task-crud'
+
+Said_Temirhanov-@Said_Temirhanov MINGW64 ~/task-manager (feature/task-crud)
+$ echo "// Task CRUD operations" > src/tasks.js
+
+Said_Temirhanov-@Said_Temirhanov MINGW64 ~/task-manager (feature/task-crud)
+$ git add src/tasks.js
+warning: in the working copy of 'src/tasks.js', LF will be replaced by CRLF the next time Git touches it
+
+Said_Temirhanov-@Said_Temirhanov MINGW64 ~/task-manager (feature/task-crud)
+$ git commit -m "Add task CRUD operations"
+[feature/task-crud 3aff703] Add task CRUD operations
+ 1 file changed, 1 insertion(+)
+ create mode 100644 src/tasks.js
+
+Said_Temirhanov-@Said_Temirhanov MINGW64 ~/task-manager (feature/task-crud)
+$ git checkout develop
+Switched to branch 'develop'
+
+Said_Temirhanov-@Said_Temirhanov MINGW64 ~/task-manager (develop)
+$ git merge --no-ff feature/task-crud
+Merge made by the 'ort' strategy.
+ src/tasks.js | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 src/tasks.js
+
+Said_Temirhanov-@Said_Temirhanov MINGW64 ~/task-manager (develop)
+$ git tag -a v1.0.0 -m
+error: switch `m' requires a value
+
+Said_Temirhanov-@Said_Temirhanov MINGW64 ~/task-manager (develop)
+$
